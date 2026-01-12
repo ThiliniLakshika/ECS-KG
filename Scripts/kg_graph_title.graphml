@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Ralph Mata">
+      <data key="d0">evt:namedEntity</data>
+    </node>
+    <node id="Miami-Dade Police Department">
+      <data key="d0">evt:namedEntity</data>
+    </node>
+    <node id="internal affairs lieutenant">
+      <data key="d0">evt:arg</data>
+    </node>
+    <node id="working">
+      <data key="d0">evt</data>
+    </node>
+    <node id="2010">
+      <data key="d0">evt:Temp.Data</data>
+    </node>
+    <node id="2014">
+      <data key="d0">evt:Temp.Data</data>
+    </node>
+    <node id="[2010 - 2014]">
+      <data key="d0">evt:Temp.Data</data>
+    </node>
+    <edge source="Ralph Mata" target="Miami-Dade Police Department" id="0">
+      <data key="d1">working</data>
+    </edge>
+    <edge source="Ralph Mata" target="Miami-Dade Police Department" id="1">
+      <data key="d1">organization</data>
+    </edge>
+    <edge source="Ralph Mata" target="internal affairs lieutenant" id="0">
+      <data key="d1">role</data>
+    </edge>
+    <edge source="working" target="Ralph Mata" id="0">
+      <data key="d1">nsubj</data>
+    </edge>
+    <edge source="working" target="Ralph Mata" id="1">
+      <data key="d1">PER</data>
+    </edge>
+    <edge source="working" target="Miami-Dade Police Department" id="0">
+      <data key="d1">pobj</data>
+    </edge>
+    <edge source="working" target="Miami-Dade Police Department" id="1">
+      <data key="d1">ORG</data>
+    </edge>
+    <edge source="working" target="internal affairs lieutenant" id="0">
+      <data key="d1">attr</data>
+    </edge>
+    <edge source="working" target="2010" id="0">
+      <data key="d1">timeStart</data>
+    </edge>
+    <edge source="working" target="2014" id="0">
+      <data key="d1">timeEnd</data>
+    </edge>
+    <edge source="working" target="[2010 - 2014]" id="0">
+      <data key="d1">temporalDuration</data>
+    </edge>
+  </graph>
+</graphml>

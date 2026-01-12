@@ -1,0 +1,6 @@
+preProcessText 
+used only preprocess_text_forEmbedding
+
+extractions 
+used only extract_triples_with_coref_and_spacy
+
